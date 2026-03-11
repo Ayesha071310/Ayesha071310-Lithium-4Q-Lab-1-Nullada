@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First Webpage</title>
+
+    <meta charset="UTF-8">
+    <meta name="author" content="Ayesha">
+
+</head>
+
+<body>
+    <form name="information" action="checkout.html" onsubmit="validInformation()">
+        <label for="name">Name: </label>
+        <input type="text" name="name" id="name" required>
+        <br><br>
+        <label for="eggplant">How many eggplant do you want to purchase? </label>
+        <input type="number" name="eggplant" id="eggplant" min="0">
+        <br><br>
+        <label for="squash">How many squash do you want to purchase? </label>
+        <input type="number" name="squash" id="squash" min="0">
+        <br><br>
+        <label for="pay">How much money do you have? </label>
+        <input type="number" name="pay" id="pay" min="0">
+        <br><br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+    <script src="index.js"></script>
+</body>
+
+</html>
